@@ -1,1 +1,4 @@
-Welcome to the HackerTyper wiki!
+Features to implement:
+
+* "Wake up, Neo.."
+* Download/Upload Bar
