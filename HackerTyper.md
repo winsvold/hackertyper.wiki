@@ -1,1 +1,1 @@
-https://github.com/winsvold/HackerTyper/blob/master/wiki/hackerTyper.gif
+![HackerTyper](https://github.com/winsvold/HackerTyper/blob/master/wiki/hackerTyper.gif)
